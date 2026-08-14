@@ -1,0 +1,10 @@
+# 走子 · 成阵（小豆）同屏双人
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.log
